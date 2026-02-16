@@ -1,0 +1,805 @@
+@font-face {
+  font-family: "myFont";
+  src: url(./myFonts/YekanBakh-VF.ttf);
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "myFont" !important;
+  background-color: #f3f3f3;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+  font-family: "myFont" !important ;
+}
+.mainHeader {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 80px;
+  padding-top: 2%;
+}
+.oneObject {
+  width: 25%;
+}
+.oneObject img {
+  margin-right: 20%;
+}
+.twoObject {
+  width: 45%;
+  display: flex;
+  flex-direction: row;
+  margin: 0 10%;
+}
+.twoObject ul {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+}
+.twoObject ul li {
+  width: 100%;
+  list-style: none;
+  text-decoration: none;
+}
+.twoObject ul li a {
+  text-decoration: none;
+  font-style: normal;
+  font-weight: 450;
+  font-size: 18px;
+  line-height: 28px;
+  text-align: justify;
+  color:blue;
+}
+.threeObject {
+  width: 30%;
+  justify-content: center;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: row;
+}
+.threeObject h4 {
+  margin-top: 2px;
+  margin-left: 40px;
+}
+.mainPage {
+  width: 100%;
+  height: 80vh;
+  background-color: #f3f3f3;
+  display: flex;
+  flex-direction: row;
+}
+.mainPageRight {
+  background-color: blue;
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+}
+.calenderObject {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: center;
+  height: 20vh;
+  background-color: blue;
+  align-items: center;
+}
+.calenderObjectWhite {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 20vh;
+  background-color: #f3f3f3;
+  justify-content: center;
+  align-items: center;
+}
+.calenderObjectWhite1 {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 20vh;
+  background-color: #f3f3f3;
+  border-top-left-radius: 25px;
+  justify-content: center;
+  align-items: center;
+}
+.itemCalender {
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  color: #ffffff;
+}
+.itemCalenderBlack {
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  color: #000;
+}
+.pipe {
+  margin-left: 8%;
+  margin-right: 8%;
+  width: 0px;
+  height: 40.19px;
+  margin-top: 7%;
+  border: 1px solid #ffffff;
+}
+.pipeBlack {
+  margin-left: 8%;
+  margin-right: 8%;
+  width: 0px;
+  height: 40.19px;
+  border: 1px solid #000;
+  margin-top: 7%;
+}
+.degreeItem {
+    width: 40%;
+    padding-top: 4%;
+}
+.degreeItem h5 {
+  font-size: 16px;
+}
+.dateItem h4 {
+  font-size: 24px;
+}
+.dateItem {
+  width: 135%;
+}
+.percentBetween {
+  margin-top: 13%;
+  font-size: 16px;
+}
+.percentBetwen {
+  margin-top: 5%;
+}
+
+.mainPageLeft {
+  width: 80%;
+  background-color: blue;
+  border-bottom-right-radius: 25px;
+  display: flex;
+  flex-direction: column;
+}
+.sectionOne {
+  width: 100%;
+  height: 36vh;
+  display: flex;
+  flex-direction: row;
+}
+.sectionOneObj {
+  width: 60%;
+}
+.sectionOneObj1 {
+  width: 40%;
+}
+.boxData {
+  width: 40%;
+  height: 32.5vh;
+  display: flex;
+  flex-direction: column;
+  margin: 5% auto 0;
+}
+.mainData {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: center;
+}
+.mainData h1 {
+  width: 172.47px;
+  height: 157.31px;
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 300;
+  font-size: 159.905px;
+  line-height: 194px;
+  text-align: right;
+  color: #ffffff;
+}
+.degreeMainData {
+  width: 41.23px;
+  height: 76.89px;
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 100;
+  font-size: 124.926px;
+  line-height: 152px;
+  text-align: right;
+  color: #ffffff;
+  margin-left: 5%;
+}
+.characterDegree {
+  width: 51px;
+  height: 80px;
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 68.7092px;
+  line-height: 83px;
+  margin-top: 12%;
+  text-align: right;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+.detailWeatherBox {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 12vh;
+}
+.detailWeatherIcon {
+  width: 35%;
+  display: flex;
+  direction: ltr;
+  flex-direction: column;
+}
+.detailWeatherPipe {
+  width: 10%;
+}
+.detailWeatherDesc {
+  width: 57%;
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  padding-top: 2%;
+  padding-bottom: 1%;
+  font-family: "myFont";
+  justify-content: space-around;
+}
+.detailWeatherDesc h4 {
+  font-family: "Yekan Bakh VF";
+  font-style: normal;
+  font-weight: 325;
+  font-size: 18px;
+  line-height: 119.5%;
+  text-align: right;
+  color: #ffffff;
+}
+.detailWeatherDesc h3 {
+  font-family: "Yekan Bakh VF";
+  font-style: normal;
+  font-weight: 325;
+  font-size: 40px;
+  line-height: 119.5%;
+  text-align: right;
+  color: #ffffff;
+}
+.detailWeatherDesc h5 {
+  font-family: "Yekan Bakh VF";
+  font-style: normal;
+  font-weight: 325;
+  font-size: 18px;
+  line-height: 119.5%;
+  text-align: right;
+  color: #ffffff;
+}
+.dflexIcon {
+  display: flex;
+  flex-direction: row;
+  padding: 4px 0 4px 6px;
+}
+
+.dflexIcon h5 {
+  color: #ffffff;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+}
+.dflexIcon img {
+  margin-right: 15px;
+}
+.detailWeatherPipe1 {
+  width: 0px;
+  height: 93.17px;
+  margin: 0 auto 0;
+  border: 1.5px solid #ffffff;
+}
+
+.sectionTwo {
+  width: 100%;
+  height: 9vh;
+}
+
+.timeLine {
+  background-image: url(./img/ghorun.png);
+  width: 147px;
+  height: 167px;
+  float: left;
+  margin-top: -5%;
+  background-repeat: no-repeat;
+}
+.dflextime {
+  display: flex;
+  flex-direction: column;
+  margin: 38% auto 0;
+  width: 50%;
+}
+.timelineBG {
+  margin-top: -6%;
+}
+
+.sectionThree {
+  width: 100%;
+  height: 35vh;
+}
+.timelineDesplay {
+  display: flex;
+  flex-direction: column;
+}
+.timelineObj {
+  width: 75px;
+  height: 39px;
+}
+.timeOnorOff {
+  display: flex;
+  flex-direction: row;
+  margin-top: 4%;
+  width: 122%;
+}
+
+.timeOff {
+  margin-left: 22.2%;
+}
+
+.sectionOneBody {
+  justify-content: center;
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  padding-top: 8%;
+}
+.textSectionOne {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  margin-right: 0%;
+}
+.sectionOneBody img {
+  width: 504.24px;
+  height: 271.07px;
+}
+.ImgSectionOne {
+  width: 50%;
+  text-align: center;
+}
+.textSectionOne h2 {
+  font-family: "myFont";
+  font-style: normal;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 185%;
+  color: #000;
+}
+.textSectionOne p {
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 325;
+  line-height: 180%;
+  text-align: justify;
+  font-size: 20px;
+  padding-top: 4%;
+  letter-spacing: -0.02em;
+}
+.dflexText {
+  width: 75%;
+  margin-right: 5%;
+}
+.sectionTwoBody {
+  width: 100%;
+  padding-top: 8%;
+}
+.sectionTwoBody h3 {
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 168.5%;
+  text-align: center;
+  letter-spacing: -0.025em;
+  color: #000;
+}
+.sectionTwoBody p {
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 325;
+  font-size: 20px;
+  line-height: 168.5%;
+  text-align: center;
+  letter-spacing: -0.02em;
+  color: #000;
+  margin-top: 4%;
+}
+.sectionTwoTxt {
+  margin: 0 auto;
+  width: 48%;
+  align-items: center;
+}
+.sectionThreeBody {
+  width: 100%;
+  margin-top: 4%;
+  align-items: center;
+  background-color: palevioletred;
+  height: 30vh;
+}
+.sectionThreeBox {
+  display: flex;
+  flex-direction: row;
+  margin: 15% auto 0;
+  width: 75%;
+  justify-content: space-around;
+}
+.box1, .box2, .box3, .box4 {
+  width: 23%;
+  height: 38vh;
+  background-color: #ffffff;
+  border-radius: 30px;
+  margin-top: -11%;
+  text-align: center;
+}
+.box1 img {
+  margin-top: 8%;
+  margin-bottom: 4%;
+}
+.box2 img {
+  margin-top: 8%;
+  margin-bottom: 4%;
+}
+.box3 img {
+  margin-top: 8%;
+  margin-bottom: 4%;
+}
+.box4 img {
+  margin-top: 8%;
+  margin-bottom: 4%;
+}
+.box1 h5 {
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 31px;
+  width: 80%;
+  text-align: center;
+  color: #000;
+  margin: 0 auto;
+}
+.box2 h5 {
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 31px;
+  width: 80%;
+  text-align: center;
+  color: #000;
+  margin: 0 auto;
+}
+.box3 h5 {
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 31px;
+  width: 80%;
+  text-align: center;
+  color: #000;
+  margin: 0 auto;
+}
+.box4 h5 {
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 31px;
+  width: 95%;
+  text-align: center;
+  color: #000;
+  margin: 0 auto;
+}
+.box1 p {
+  width: 81%;
+  margin: 0 auto;
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 25px;
+  text-align: center;
+  padding-top: 5%;
+  color: #bababa;
+}
+.box2 p {
+  width: 81%;
+  margin: 0 auto;
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 25px;
+  text-align: center;
+  padding-top: 5%;
+  color: #bababa;
+}
+.box3 p {
+  width: 81%;
+  margin: 0 auto;
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 25px;
+  text-align: center;
+  padding-top: 5%;
+  color: #bababa;
+}
+.box4 p {
+  width: 81%;
+  margin: 0 auto;
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 25px;
+  text-align: center;
+  padding-top: 5%;
+  color: #bababa;
+}
+.sectionFour {
+  width: 100%;
+  padding-top: 5%;
+  background-color: blue;
+  color: #ffffff;
+height: 55vh;
+}
+.sectionFourTxt {
+  width: 49%;
+  margin: 0 auto;
+  text-align: justify;
+  align-items: center;
+}
+.sectionFourTxt h4 {
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 168.5%;
+  text-align: center;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+}
+.sectionFourTxt p {
+  font-family: "myFont";
+  font-style: normal;
+  font-weight: 325;
+  font-size: 20px;
+  line-height: 168.5%;
+  padding-top: 3%;
+  text-align: center;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+
+footer{
+    width: 100%;
+    background-color:palevioletred ;
+}
+.footer{
+    display: flex;
+    flex-direction: row;
+}
+.rightDis {
+  width: 50%;
+  margin-right: 6%;
+  margin-top: 5%;
+  font-family: 'myFont';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 31px;
+  align-items: center;
+  text-align: right;
+  color: #FFFFFF;
+}
+.rightDis h5 {
+  padding: 8px 0;
+  font-family: 'myFont';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 31px;
+  align-items: center;
+  text-align: right;
+  color: #FFFFFF;
+}
+.leftDis{
+width: 50%;
+display: flex;
+flex-direction: column;
+margin-right: 4%;
+}
+
+.leftDis h4 {
+  font-family: 'myFont';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 34px;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  margin-bottom: 2%;
+  margin-top: 11%;
+}
+
+.sendMail {
+  width: 541px;
+  height: 55px;
+}
+.sendMail input {
+  background: blue;
+  border: 2px solid palevioletred;
+  border-radius: 5px;
+  width: 354.92px;
+  height: 55px;
+  margin-top: 3px;
+}
+
+.sendMail input::placeholder{
+  font-family: 'myFont';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+text-transform: uppercase;
+color: #FFFFFF;
+padding-right: 5px;
+}
+
+.sendMail button {
+  background: #CBCBCB;
+  border-radius: 5px;
+  width: 162.92px;
+  height: 61px;
+  margin-top: 0%;
+  border: 3px solid #CBCBCB;
+  margin-right: 6px;
+}
+.sendMail button h5{
+    font-family: 'myFont';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 31px;
+text-transform: uppercase;
+color: blue;
+}
+
+.leftDis textarea {
+  width: 531.55px;
+  height: 132.85px;
+  background: blue;
+  border: 2px solid palevioletred;
+  border-radius: 5px;
+  margin-top: 3%;
+}
+
+.sectionFive {
+  width: 100%;
+  height: 68vh;
+}
+.sectionFiveBox {
+  width: 80%;
+  height: 41vh;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  margin: -9% auto 0;
+  border-radius: 30px;
+}
+
+.sectionFiveBorder {
+  width: 79.8%;
+  height: 18px;
+  position: absolute;
+  background: blue;
+  box-shadow: 0px 22px 68px rgba(0, 0, 0, 0.11);
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+  margin-top: 0.24px;
+  /* top: 35px; */
+  margin-right: 2.1px;
+}
+.circleBorder{
+  box-sizing: border-box;
+  width: 183px;
+  height: 183px;
+  border: 1.5px solid blue;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+.circleBorder img{
+  width: 150px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+}
+.sectionFiveTitr {
+  width: 640px;
+  height: 76px;
+  z-index: 1;
+  background-color: palevioletred;
+  border-radius: 221px;
+  margin: -3% auto 0;
+}
+.sFT {
+  width: 100%;
+  z-index: 1;
+}
+.numberProduct {
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: row;
+  margin-top: 3%;
+  align-items: center;
+}
+.circleBorder img {
+  margin-right: 9%;
+  margin-top: 9%;
+}
+.boxProduct {
+  width: 217px;
+  height: 206px;
+}
+.boxProduct h4 {
+  font-family: 'myFont';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 31px;
+  text-align: center;
+  color: #000000;
+  margin: 11px auto;
+}
+.sectionFiveTitr h3 {
+  font-family: 'myFont';
+  font-style: normal;
+  font-weight: 450;
+  font-size: 28px;
+  line-height: 168.5%;
+  text-align: right;
+  display: table;
+  letter-spacing: -0.025em;
+  color: #000000;
+  margin: 0 auto;
+  padding-top: 2%;
+}
+.slides {
+  width: 47.12px;
+  height: 47.12px;
+  align-items: center;
+  background: #FFFFFF;
+  border-radius: 50%;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.11);
+  text-align: center;
+}
+.slides img{
+  margin-top: 27%;
+}
+.socialMedia {
+  display: flex;
+  flex-direction: row;
+  width: 30%;
+  height: 5vh;
+  font-size: 24px;
+  margin-top: 2%;
+  justify-content: space-between;
+  margin-bottom: 8%;
+}
